@@ -87,7 +87,7 @@ div.opened-tiddlers-bar-tabs span.tc-droppable {
 }
 
 /** 收起侧边栏的按钮 - 下移避免被顶部标题栏遮挡 */
-.tc-topbar-right {
+body .tc-topbar-right {
   top: calc(var(--menubar-height) + 4px);
   z-index: 999;
 }
